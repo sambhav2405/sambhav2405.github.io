@@ -83,6 +83,12 @@ const techStack = {
 const workExperiences = {
   display: true,
   experience: [
+    {role: "Developer", company: "TheMCQ App", companylogo: require("./assets/images/sj_mcq.png"), date: "Present",
+     desc: "Exam preparation platform for UPSC and RAS aspirants.",
+     descBullets: ["MCQ practice and Prelims mock tests", "AI Mains answer-copy checking, topper answers and mentoring"]},
+    {role: "Developer", company: "Lalita Polymer and Packaging", companylogo: require("./assets/images/sj_lalita.png"), date: "Sep 2026 – Present",
+     desc: "Website and product catalogue for a maker of plastic housewares.",
+     descBullets: ["Online product catalogue for retailers", "Live at lalitapolymer.com"]},
     {role: "Founder & Full-Stack Developer", company: "CampusBee", companylogo: require("./assets/images/sj_campusbee.png"), date: "Jan 2026 – Present",
      desc: "A student networking platform with live chat, team formation and event tracking.",
      descBullets: ["Designed onboarding, profile and collaboration flows", "Hosted and optimised on Cloudflare"]},
@@ -114,7 +120,18 @@ const bigProjects = {
     {projectName: "CampusBee", projectDesc: "Networking for college communities: live chat, team formation and event tracking.", footerLink: [{name: "Visit Website", url: "https://campusbee.me"}]},
     {projectName: "Rakshak360 / OmniKavach", projectDesc: "Android safety agent: hardware SOS, scam-call detection and hidden camera checks.", footerLink: []},
     {projectName: "Fresh Mart", projectDesc: "Order groceries and food from home.", footerLink: [{name: "Visit Website", url: "https://canteen-v1.onrender.com/"}, {name: "Code", url: "https://github.com/sambhav2405/CANTEEN-V1"}]},
-    {projectName: "The Sambhav Site", projectDesc: "An earlier site of mine, still online.", footerLink: [{name: "Visit Website", url: "https://store-sambhav1.vercel.app"}]}
+    {projectName: "The Sambhav Site", projectDesc: "An earlier site of mine, still online.", footerLink: [{name: "Visit Website", url: "https://store-sambhav1.vercel.app"}]},
+    {projectName: "Lalita Polymer and Packaging", projectDesc: "Business website and product catalogue of durable plastic housewares for retailers.", footerLink: [{name: "Visit Website", url: "https://lalitapolymer.com"}]},
+    {projectName: "Academic Pro (Attendance)", projectDesc: "Attendance and academic companion for college students.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/Attendance-/"}, {name: "Code", url: "https://github.com/sambhav2405/Attendance-"}]},
+    {projectName: "SKIT Notes Hub", projectDesc: "Engineering notes and resources for SKIT students.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/skit-notes/"}, {name: "Code", url: "https://github.com/sambhav2405/skit-notes"}]},
+    {projectName: "LIC Advisor Website", projectDesc: "Website explaining LIC plans and agent benefits.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/LIC/"}, {name: "Code", url: "https://github.com/sambhav2405/LIC"}]},
+    {projectName: "Smart Health Assistant", projectDesc: "A health assistant web app.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/medical/"}, {name: "Code", url: "https://github.com/sambhav2405/medical"}]},
+    {projectName: "City Bus Tracker", projectDesc: "City bus tracking web app for Punjab.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/bus/"}, {name: "Code", url: "https://github.com/sambhav2405/bus"}]},
+    {projectName: "UPSC AI Answer Checker", projectDesc: "Question-wise AI analysis of written answers.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/cheaker/"}, {name: "Code", url: "https://github.com/sambhav2405/cheaker"}]},
+    {projectName: "Riwaayat", projectDesc: "Website of a local ethnic clothing store.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/Rashi-/"}, {name: "Code", url: "https://github.com/sambhav2405/Rashi-"}]},
+    {projectName: "CampusConnect", projectDesc: "Platform listing opportunities for students.", footerLink: []},
+    {projectName: "College Canteen", projectDesc: "Canteen ordering web app.", footerLink: [{name: "Code", url: "https://github.com/sambhav2405/canteen"}]},
+    {projectName: "AI Call Shield", projectDesc: "AI help against suspicious phone calls.", footerLink: []}
   ],
   display: true
 };
