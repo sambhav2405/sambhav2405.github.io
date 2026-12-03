@@ -83,18 +83,18 @@ const techStack = {
 const workExperiences = {
   display: true,
   experience: [
-    {role: "Developer", company: "TheMCQ App", companylogo: require("./assets/images/sj_mcq.png"), date: "Present",
-     desc: "Exam preparation platform for UPSC and RAS aspirants.",
+    {role: "Lead Developer", company: "TheMCQ App", companylogo: require("./assets/images/sj_mcq.png"), date: "Aug 2026 – Present",
+     desc: "Main developer of an exam preparation platform for UPSC and RAS aspirants.",
      descBullets: ["MCQ practice and Prelims mock tests", "AI Mains answer-copy checking, topper answers and mentoring"]},
-    {role: "Developer", company: "Lalita Polymer and Packaging", companylogo: require("./assets/images/sj_lalita.png"), date: "Sep 2026 – Present",
+    {role: "Freelance Developer", company: "Lalita Polymer and Packaging", companylogo: require("./assets/images/sj_lalita.png"), date: "Sep 2026 – Present",
      desc: "Website and product catalogue for a maker of plastic housewares.",
      descBullets: ["Online product catalogue for retailers", "Live at lalitapolymer.com"]},
     {role: "Founder & Full-Stack Developer", company: "CampusBee", companylogo: require("./assets/images/sj_campusbee.png"), date: "Jan 2026 – Present",
      desc: "A student networking platform with live chat, team formation and event tracking.",
      descBullets: ["Designed onboarding, profile and collaboration flows", "Hosted and optimised on Cloudflare"]},
     {role: "Product Developer", company: "OmniKavach", companylogo: require("./assets/images/sj_omni.png"), date: "Sep 2025 – Present",
-     desc: "A multi-layered personal safety app.",
-     descBullets: ["Hardware-triggered SOS workflows", "Scam call detection and hidden camera tracking"]},
+     desc: "An Android personal safety app (prototype).",
+     descBullets: ["Scam detection for calls, SMS and notifications, with an on-device AI assistant", "Hidden camera scanning, SOS and decoy call tools, safety map, complaint draft generator"]},
     {role: "Freelance Developer & Growth Partner", company: "Retail and LIC business clients", companylogo: require("./assets/images/sj_free.png"), date: "2024 – Present",
      desc: "Custom tools and marketing for local businesses.",
      descBullets: ["Inventory systems, dashboards and lead tracking", "Ad campaign funnels and automation"]}
