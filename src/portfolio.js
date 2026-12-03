@@ -119,18 +119,14 @@ const bigProjects = {
     {projectName: "TheMCQ App", projectDesc: "UPSC and RAS MCQ practice, mock tests, AI Mains copy check, topper answers and mentoring.", footerLink: [{name: "Visit Website", url: "https://themcqapp.com"}]},
     {projectName: "CampusBee", projectDesc: "Networking for college communities: live chat, team formation and event tracking.", footerLink: [{name: "Visit Website", url: "https://campusbee.me"}]},
     {projectName: "Rakshak360 / OmniKavach", projectDesc: "Android safety agent: hardware SOS, scam-call detection and hidden camera checks.", footerLink: []},
-    {projectName: "Fresh Mart", projectDesc: "Order groceries and food from home.", footerLink: [{name: "Visit Website", url: "https://canteen-v1.onrender.com/"}, {name: "Code", url: "https://github.com/sambhav2405/CANTEEN-V1"}]},
     {projectName: "The Sambhav Site", projectDesc: "An earlier site of mine, still online.", footerLink: [{name: "Visit Website", url: "https://store-sambhav1.vercel.app"}]},
     {projectName: "Lalita Polymer and Packaging", projectDesc: "Business website and product catalogue of durable plastic housewares for retailers.", footerLink: [{name: "Visit Website", url: "https://lalitapolymer.com"}]},
     {projectName: "Academic Pro (Attendance)", projectDesc: "Attendance and academic companion for college students.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/Attendance-/"}, {name: "Code", url: "https://github.com/sambhav2405/Attendance-"}]},
-    {projectName: "SKIT Notes Hub", projectDesc: "Engineering notes and resources for SKIT students.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/skit-notes/"}, {name: "Code", url: "https://github.com/sambhav2405/skit-notes"}]},
     {projectName: "LIC Advisor Website", projectDesc: "Website explaining LIC plans and agent benefits.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/LIC/"}, {name: "Code", url: "https://github.com/sambhav2405/LIC"}]},
     {projectName: "Smart Health Assistant", projectDesc: "A health assistant web app.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/medical/"}, {name: "Code", url: "https://github.com/sambhav2405/medical"}]},
     {projectName: "City Bus Tracker", projectDesc: "City bus tracking web app for Punjab.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/bus/"}, {name: "Code", url: "https://github.com/sambhav2405/bus"}]},
     {projectName: "UPSC AI Answer Checker", projectDesc: "Question-wise AI analysis of written answers.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/cheaker/"}, {name: "Code", url: "https://github.com/sambhav2405/cheaker"}]},
     {projectName: "Riwaayat", projectDesc: "Website of a local ethnic clothing store.", footerLink: [{name: "Visit Website", url: "https://sambhav2405.github.io/Rashi-/"}, {name: "Code", url: "https://github.com/sambhav2405/Rashi-"}]},
-    {projectName: "CampusConnect", projectDesc: "Platform listing opportunities for students.", footerLink: []},
-    {projectName: "College Canteen", projectDesc: "Canteen ordering web app.", footerLink: [{name: "Code", url: "https://github.com/sambhav2405/canteen"}]},
     {projectName: "AI Call Shield", projectDesc: "AI help against suspicious phone calls.", footerLink: []}
   ],
   display: true
@@ -154,10 +150,14 @@ const achievementSection = {
 
 const blogSection = {
   title: "Blogs",
-  subtitle: "",
+  subtitle: "Notes from things I have built",
   displayMediumBlogs: "false",
-  blogs: [],
-  display: false
+  blogs: [
+    {url: "https://sambhav2405.github.io/blog/face-orbit.html", title: "Building Face Orbit", description: "Sorting photos by person without sending them away."},
+    {url: "https://sambhav2405.github.io/blog/choosing-a-face-model.html", title: "Testing face models", description: "What I compared before keeping my current model."},
+    {url: "https://sambhav2405.github.io/blog/faster-with-gpu.html", title: "Faster scans with a GPU", description: "From about 14.6 to 26 photos per second on my laptop."}
+  ],
+  display: true
 };
 
 // Talks Sections
